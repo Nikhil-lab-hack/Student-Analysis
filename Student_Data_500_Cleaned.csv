@@ -1,0 +1,501 @@
+Student_ID,Student_Name,School_Name,Mathematics,Science,History,Geography,Grade,Gender
+S0001,Michael Sanders,Marshall-Russo School,100,69,71,84,A,Female
+S0002,Jennifer Morgan,"Wood, Powell and Ramirez School",56,48,91,60,B,Female
+S0003,Michael Gilmore,Miller Ltd School,81,57,56,66,B,Female
+S0004,Albert Meyer,Rogers LLC School,81,82,95,90,A,Female
+S0005,Michael Brown,Wright-Moore School,77,57,93,91,B+,Female
+S0006,Timothy Smith,Hicks Ltd School,61,54,80,84,B,Female
+S0007,Brian Scott Jr.,Coleman and Sons School,83,54,61,61,B,Female
+S0008,Angela Chan,"Avila, West and Miller School",63,39,46,76,C,Male
+S0009,James Brewer Jr.,"Walker, Bell and Rush School",54,52,71,68,B,Male
+S0010,Jordan Becker,Hodges-Hancock School,45,57,79,75,B,Female
+S0011,Martin Freeman,Thomas-Rogers School,41,98,92,97,A,Male
+S0012,Darrell Pena,"Peterson, Davidson and Sanchez School",58,98,99,82,A,Female
+S0013,Joy Williams,Graham and Sons School,74,47,51,67,C,Female
+S0014,Donna Cooper,Walter LLC School,80,51,40,39,C,Female
+S0015,Jeffrey Nguyen,Dyer Inc School,97,93,49,41,B+,Male
+S0016,Samantha Hill,Phillips-Ryan School,99,97,75,73,A,Male
+S0017,Todd Valdez,"Wright, Morgan and Carson School",92,78,62,39,B,Male
+S0018,Dr. Jonathan Brooks,Robinson LLC School,89,87,84,88,A,Female
+S0019,Sharon Johnson,Moore PLC School,92,68,85,46,B+,Male
+S0020,Kendra Hernandez DVM,Brooks-Erickson School,72,66,73,99,B+,Male
+S0021,Tammy Taylor,Newton-Day School,47,95,79,76,B+,Male
+S0022,Claudia Clayton,Bennett-Blackwell School,76,66,77,96,B+,Female
+S0023,Kathleen Gillespie,"Ruiz, Sanchez and Barnes School",40,42,55,93,C,Female
+S0024,Peter Mcclure,"James, Skinner and Fisher School",35,49,89,39,C,Male
+S0025,Kara Mooney,Harris-Jones School,54,97,78,87,B+,Male
+S0026,Martin Smith,Fuller-Frazier School,47,36,85,36,C,Male
+S0027,Stacy Howell,"Myers, Griffin and Holt School",65,78,86,43,B,Female
+S0028,Deanna Weiss,Kennedy Group School,49,37,87,73,B,Female
+S0029,James Olson,"Patel, Kennedy and Williams School",65,90,78,72,B+,Female
+S0030,Kevin Price,Lee Ltd School,60,97,48,40,B,Female
+S0031,Kelly Parsons,"Diaz, Adams and Bishop School",68,69,35,51,C,Male
+S0032,Connor Campbell,"Page, Allen and Padilla School",45,65,95,75,B+,Female
+S0033,Michael Underwood,"Morrison, Perez and Moore School",57,93,65,79,B+,Male
+S0034,Ryan Hunt,Walker-Wilson School,66,91,50,76,B+,Female
+S0035,Nicole Barnes,Rodriguez Inc School,81,96,44,78,B+,Female
+S0036,Marcus Morris,"Thompson, Nelson and Henson School",85,70,41,45,B,Male
+S0037,Eric Gutierrez,Sanchez-Collins School,57,36,97,58,B,Male
+S0038,Jonathan Cuevas,"Hanson, Bowen and Carpenter School",71,98,89,73,A,Female
+S0039,Stephanie Smith,Castro Ltd School,69,35,57,55,C,Female
+S0040,Betty Gomez,Mejia Ltd School,89,53,66,47,B,Female
+S0041,Jamie Spencer,Clark PLC School,95,46,76,92,B+,Female
+S0042,Tony Jimenez,Little-Carter School,48,80,35,57,C,Male
+S0043,Andrew Mcfarland,"Barnes, Blackburn and Mclean School",72,43,92,44,B,Female
+S0044,Jean Ayala,Marquez-Sherman School,41,49,80,75,B,Male
+S0045,Mr. Michael Berry,Hood-Gordon School,39,76,94,46,B,Female
+S0046,Christian Hanson,Stephenson LLC School,92,79,38,60,B,Female
+S0047,Jeffrey Shelton,Hernandez-Johnson School,44,90,50,81,B,Female
+S0048,Jacqueline Howe DVM,Jones and Sons School,46,69,41,65,C,Male
+S0049,Danielle Johnson,"Bentley, Dawson and Thomas School",51,84,85,54,B,Female
+S0050,Theresa Young,Zuniga Group School,73,88,46,81,B+,Female
+S0051,Kenneth Dixon,"Hull, Nguyen and Ellis School",81,58,41,51,C,Female
+S0052,Steven Hamilton Jr.,Davis-Miller School,49,78,70,46,B,Female
+S0053,Lisa Brady,"Davis, Barker and Cabrera School",51,78,66,62,B,Female
+S0054,Michelle Johnson,"Martin, Davies and Calderon School",56,48,41,40,D,Female
+S0055,Joanna Salazar,"Johnson, Wilson and Nichols School",89,89,71,36,B+,Female
+S0056,Jeffrey Contreras,Harrington-Green School,36,96,53,79,B,Female
+S0057,Jason Rodgers,Clark-Nguyen School,95,61,99,56,B+,Male
+S0058,Elizabeth Cardenas,Branch LLC School,78,50,67,90,B+,Male
+S0059,Cole Miller,Barrera-Wang School,81,90,90,64,A,Female
+S0060,Denise Mcdonald,Morse-Bailey School,60,70,37,89,B,Female
+S0061,Ms. Sarah Pugh,Smith PLC School,52,59,83,94,B+,Female
+S0062,Randall Rios,Johnson LLC School,79,76,64,45,B,Female
+S0063,Ms. Catherine Richards MD,Alvarez Ltd School,57,96,50,61,B,Female
+S0064,Kaitlyn Salas,Gray Inc School,97,95,51,68,B+,Male
+S0065,Charles Hood,Blair and Sons School,100,81,67,67,B+,Female
+S0066,James Fields,Owen Ltd School,46,80,41,92,B,Male
+S0067,Carlos Hodges,Richardson PLC School,89,41,84,84,B+,Male
+S0068,Cameron Keith,Lopez Inc School,69,57,44,93,B,Male
+S0069,Reginald Spencer,Long and Sons School,66,46,56,72,B,Male
+S0070,Amber Flores,York-Garrison School,37,83,67,65,B,Female
+S0071,Samuel Taylor,"Lawson, Stone and Martinez School",87,97,84,78,A,Female
+S0072,Elizabeth Cobb,Proctor LLC School,68,91,64,64,B+,Male
+S0073,Kathryn Lewis,"Grimes, Gomez and Hunter School",36,35,82,89,B,Female
+S0074,Marie Rios,"Brown, Frazier and Lam School",43,53,55,75,C,Female
+S0075,Elizabeth Norman,Grant Inc School,92,71,65,94,A,Female
+S0076,Sarah Robinson,Bishop PLC School,60,60,94,89,B+,Female
+S0077,Michael Davis,"Benton, Carter and Tyler School",63,54,45,79,B,Male
+S0078,Colin Tyler,Hill-Hamilton School,81,87,67,98,A,Male
+S0079,Larry Jordan,"Contreras, Mccarty and Estrada School",41,70,81,95,B+,Female
+S0080,Keith Nicholson,"Russell, Morrison and Wade School",82,88,58,67,B+,Male
+S0081,Dr. Whitney Phillips,Cortez PLC School,83,38,71,54,B,Female
+S0082,Alicia Smith,Sutton-Black School,64,44,95,70,B,Female
+S0083,Seth Elliott,Hernandez PLC School,43,86,60,87,B,Female
+S0084,Andrea Burnett,Christensen-Garza School,50,69,82,59,B,Female
+S0085,John Gonzalez,"Koch, Perkins and Gray School",44,80,92,41,B,Male
+S0086,Grace Cooper,"Vega, Donovan and Wall School",35,42,59,57,D,Female
+S0087,Taylor Taylor,Lynch-Delgado School,56,49,74,59,C,Male
+S0088,Kimberly Ayala,"Little, Higgins and Adams School",38,80,47,87,B,Male
+S0089,Gary Doyle,Combs PLC School,42,44,38,61,D,Male
+S0090,Gary Ryan,Campbell LLC School,84,57,74,37,B,Female
+S0091,Tara Nelson,"Black, Cooper and Martin School",35,74,87,72,B,Female
+S0092,John Mendoza,Edwards Group School,43,71,50,35,D,Male
+S0093,Trevor Peterson,Rodriguez-Lambert School,85,55,68,74,B+,Female
+S0094,Joy Grimes,"Walker, Valdez and Berg School",53,90,55,36,C,Male
+S0095,Edward Perez,"Conley, Morales and Walker School",41,70,93,60,B,Female
+S0096,Sarah Franklin,"Benjamin, Smith and Rodriguez School",37,92,75,42,B,Female
+S0097,Philip Rodriguez,Parrish PLC School,70,80,39,53,B,Female
+S0098,Julie Simon,Brown LLC School,36,64,98,82,B+,Female
+S0099,Garrett Baker,Phillips-Cohen School,75,36,53,76,B,Female
+S0100,Justin Ross,"Butler, Cook and Nash School",85,69,48,51,B,Male
+S0101,Collin White,Ayers Group School,88,71,65,92,B+,Female
+S0102,Richard Robinson,"Marks, Scott and Norris School",71,63,95,51,B+,Male
+S0103,Charles Robles,"Evans, Calhoun and Berry School",95,71,67,48,B+,Male
+S0104,James Hamilton,"Lynn, Castaneda and Tate School",85,93,66,88,A,Female
+S0105,Philip Hernandez,Roberson-Gomez School,52,83,98,53,B+,Female
+S0106,Jonathan Jordan,Turner PLC School,56,39,58,40,D,Female
+S0107,Janice Stevens,"Rowland, Meyer and Barker School",86,93,52,66,B+,Female
+S0108,Sara Simmons,"Griffin, Wilson and Hall School",35,57,53,84,C,Male
+S0109,Mary Lopez,Shea Inc School,36,42,47,52,D,Male
+S0110,Laura Jones,"Wells, Gaines and Robinson School",69,56,97,55,B,Male
+S0111,John Rivera,Riley Group School,86,63,92,39,B+,Female
+S0112,Ronald Wilson,Sanders-Wilson School,96,88,90,39,B+,Male
+S0113,Kari Montgomery,Wright-Reynolds School,69,95,65,44,B,Male
+S0114,Sabrina Mcclure,Johnston Ltd School,43,74,63,96,B,Male
+S0115,Rachel Warner,Lopez-Fields School,46,71,68,57,B,Male
+S0116,Andrew Hall,"Porter, Richards and Esparza School",52,83,100,50,B+,Female
+S0117,William Williams,Cantrell LLC School,82,74,74,42,B,Female
+S0118,Joseph Jimenez,Romero Group School,37,89,35,79,B,Male
+S0119,Kenneth Alexander,"Green, Espinoza and Gomez School",87,96,39,69,B+,Female
+S0120,William Martinez,Willis Ltd School,92,59,42,100,B+,Female
+S0121,Morgan Hayes,"Finley, Lopez and Brown School",64,65,35,95,B,Male
+S0122,Matthew Clements,Smith and Sons School,59,41,75,97,B,Female
+S0123,Margaret Carson,Moreno and Sons School,57,43,59,91,B,Male
+S0124,Jeffrey Brown,Rodriguez-Owen School,93,100,93,52,A,Male
+S0125,Rebecca Cook,Washington-Obrien School,72,84,42,55,B,Male
+S0126,Jason Thomas,Carter-Hill School,70,95,95,83,A,Female
+S0127,Melinda Flores,Skinner Inc School,35,100,57,69,B,Female
+S0128,Jessica Garcia,Fleming LLC School,49,97,70,95,B+,Female
+S0129,Victoria Medina DDS,"Owens, Atkins and Diaz School",94,51,100,43,B+,Female
+S0130,Mary Kelly,Brown-Anderson School,71,63,98,64,B+,Male
+S0131,Joseph Coleman,Lewis and Sons School,85,75,53,55,B,Male
+S0132,Alyssa Lambert,Scott Inc School,73,52,42,89,B,Female
+S0133,Steve Charles,Foley Inc School,76,82,96,59,B+,Male
+S0134,Martin Rodriguez,"Scott, Casey and George School",59,91,80,43,B,Female
+S0135,Victor Warren,"Vega, Miller and Gordon School",41,42,70,55,C,Female
+S0136,David Richardson,"Hall, Davis and Edwards School",98,88,75,45,B+,Male
+S0137,Phyllis Hunt,"Joseph, Escobar and Gonzalez School",53,61,74,53,B,Female
+S0138,Jennifer Cantu,Ayers-Taylor School,78,75,95,52,B+,Male
+S0139,Francisco Jones,Mercer-Armstrong School,92,41,40,63,C,Female
+S0140,Darrell Moore,Cochran PLC School,75,43,35,89,B,Female
+S0141,Cynthia Smith,Johnson-Schmidt School,63,66,39,60,C,Male
+S0142,Kim Reynolds,"Brown, Booth and Garrison School",63,81,80,45,B,Female
+S0143,Michael Mills,Velasquez-Lee School,54,95,47,41,C,Male
+S0144,Calvin Porter,"Jensen, Nunez and Bell School",87,68,58,46,B,Female
+S0145,Linda Grimes,"Bailey, Hall and Thomas School",74,40,55,73,B,Male
+S0146,David Cruz,"Charles, Mills and Jackson School",51,45,39,87,C,Female
+S0147,Latasha Clark,"Moore, Sullivan and Tapia School",36,64,85,37,C,Male
+S0148,Christopher Jackson,Crawford Inc School,83,95,35,36,B,Female
+S0149,Kelly Wilkinson,Roberts-Jones School,59,65,59,50,C,Female
+S0150,Jessica Miller,Young-Mccormick School,40,83,52,49,C,Male
+S0151,Kristen Hoffman,Dixon-Walton School,93,69,57,73,B+,Male
+S0152,Ruben Booker,"Wade, Diaz and Lane School",65,51,68,76,B,Male
+S0153,Doris Garcia,Johnson-Hardin School,70,54,47,76,B,Male
+S0154,Kathryn Wilkerson,Summers-Crosby School,35,63,90,73,B,Female
+S0155,Robert Ibarra,Irwin Inc School,94,35,72,42,B,Female
+S0156,Mrs. Brenda Shepherd,Torres-Nguyen School,97,37,53,64,B,Female
+S0157,Alexis Dunn,"Bartlett, Gomez and King School",35,85,78,63,B,Male
+S0158,Tonya Robinson,"Short, Mueller and Brown School",84,66,59,97,B+,Female
+S0159,Kathryn Harmon,Mayer-King School,57,94,69,98,B+,Female
+S0160,Patrick Wilson,Clark LLC School,50,76,43,63,C,Female
+S0161,Edward Stuart,"Mckinney, Cruz and Bryant School",86,100,53,51,B+,Male
+S0162,Joshua Martin,"Barrett, Hall and Smith School",74,92,90,42,B+,Male
+S0163,Anna Parker,"Green, Turner and Martin School",96,43,41,65,B,Female
+S0164,Ronald Collins,"Matthews, Tucker and Garcia School",93,49,69,56,B,Female
+S0165,Teresa Fowler,Powell-Miller School,80,90,46,64,B+,Male
+S0166,Crystal Jacobs,"Vazquez, Harris and Barrera School",66,76,98,58,B+,Female
+S0167,Amber Smith,"Watts, Vazquez and Hammond School",69,75,95,43,B+,Male
+S0168,Nancy Pollard,Smith-Peterson School,83,47,49,85,B,Male
+S0169,James Rodriguez,Conner-King School,100,35,50,57,B,Female
+S0170,David Jones Jr.,Osborne Group School,87,93,36,67,B+,Female
+S0171,Alan Walsh,"Moreno, Holder and Patel School",60,90,45,89,B+,Female
+S0172,Nicole Reese,Mcconnell-Anthony School,90,45,48,79,B,Male
+S0173,Nathaniel Savage,Chambers-Robinson School,93,95,52,52,B+,Male
+S0174,Mary Liu MD,Kelley-Daniel School,94,81,67,49,B+,Female
+S0175,Matthew Hays,Becker Ltd School,88,67,62,61,B,Male
+S0176,Michael Cohen,"Rasmussen, Brown and Barry School",77,81,47,57,B,Female
+S0177,Charlene Johnson,"Ingram, Stephens and Huff School",75,75,83,85,B+,Male
+S0178,Jose Holloway,Brown PLC School,55,82,91,38,B,Female
+S0179,Katie Clark,Schwartz-Keller School,70,69,71,58,B,Male
+S0180,Lisa Hill,"Fry, Bullock and Kirk School",61,44,50,45,C,Male
+S0181,Michael Harrison,Evans and Sons School,35,58,91,68,B,Male
+S0182,Sarah Savage DDS,"Hickman, Beasley and Gonzalez School",100,93,91,63,A,Male
+S0183,Jesse Arroyo,Jenkins-Hill School,46,84,64,35,C,Female
+S0184,Cheyenne Stevens,Wilson-Ferguson School,79,60,87,70,B+,Male
+S0185,Amber Jones DVM,Hernandez Inc School,93,36,97,55,B+,Female
+S0186,Carrie Sloan,Solis LLC School,47,81,89,90,B+,Female
+S0187,Joe Hill,Frank-Shaw School,52,53,81,56,B,Female
+S0188,Robert Matthews,Sawyer Group School,47,52,95,62,B,Male
+S0189,Deanna Brown,Holland-Edwards School,53,76,79,42,B,Female
+S0190,Micheal Davis,Chen LLC School,64,86,79,60,B+,Male
+S0191,Patricia Ray,Miranda Inc School,37,66,44,47,D,Female
+S0192,Joanna Turner,Hoover-Powell School,78,69,84,58,B+,Female
+S0193,Kathryn Aguilar,"Ramos, Hawkins and Lozano School",73,51,41,40,C,Male
+S0194,Claire Brown,Deleon-Evans School,85,72,53,95,B+,Male
+S0195,Jose Banks,"Phelps, Brown and Bowers School",81,50,71,70,B,Male
+S0196,Mark Haynes,"Jones, Romero and Blackburn School",99,59,35,85,B,Male
+S0197,Earl Williams,Walsh LLC School,72,86,97,89,A,Female
+S0198,Richard Moore,Davis PLC School,60,82,44,52,C,Male
+S0199,Dr. Kayla Mcdonald DDS,"Jacobson, Norris and Sherman School",46,37,82,39,C,Male
+S0200,Kayla Hunt,Chan-Gray School,89,51,98,77,B+,Male
+S0201,Kara Hernandez,"West, Steele and Burgess School",48,43,63,43,D,Female
+S0202,William Jackson,Manning-Hernandez School,74,80,53,82,B+,Female
+S0203,Renee Gray,Greene-Jones School,73,71,39,96,B,Female
+S0204,Daniel Johnson,"Vaughan, Burton and Jones School",74,89,75,99,A,Female
+S0205,Caleb Mills,Barnes-Byrd School,77,95,95,56,A,Female
+S0206,Jessica Hamilton,Fischer and Sons School,83,69,82,45,B,Female
+S0207,Jose Moreno,Mccoy Inc School,80,51,51,86,B,Male
+S0208,Michael Davis,Hogan Ltd School,78,67,44,79,B,Male
+S0209,Mike Martinez,Huff-Rogers School,83,82,96,76,A,Male
+S0210,Sarah Chandler,Jackson-Gomez School,85,54,62,92,B+,Male
+S0211,Erin Gonzales,Gross-Simmons School,43,42,67,37,D,Male
+S0212,Manuel Williams,Mclaughlin Group School,49,49,67,100,B,Female
+S0213,Kevin Hudson,Clark-Howard School,38,44,87,64,C,Male
+S0214,Diamond Leonard,"Nicholson, Meyer and Wagner School",68,89,98,96,A,Male
+S0215,Stacey Miller,"Fowler, Wall and Gates School",50,48,71,73,B,Female
+S0216,Patricia Smith,Lewis Inc School,78,81,37,79,B,Male
+S0217,Angela Mercado DDS,Robinson-Lowe School,38,51,63,37,D,Female
+S0218,Wendy Green,Miller-Jones School,98,98,51,43,B+,Male
+S0219,Michelle Martinez,"Richards, Long and Thomas School",77,82,52,35,B,Male
+S0220,Timothy Bass,"Andrews, Nelson and Cruz School",40,95,41,83,B,Male
+S0221,Jose Lee,Wolfe-Stewart School,50,48,42,60,C,Female
+S0222,Mark Terrell,Walker PLC School,47,36,84,92,B,Female
+S0223,Michael Gates,Marquez-Martinez School,80,37,91,52,B,Female
+S0224,Jason Valentine,Wilkinson PLC School,72,90,55,89,B+,Female
+S0225,Steven Miles,Wallace-Castro School,90,79,70,48,B+,Male
+S0226,Troy Swanson,Gonzalez-Leach School,51,97,44,71,B,Male
+S0227,Kristin Lopez,"Perez, Preston and Mcclure School",89,99,36,44,B,Male
+S0228,Marilyn Hamilton,"Green, Young and Baker School",78,45,88,45,B,Male
+S0229,Donald Garcia,Evans-Wilson School,60,55,42,67,C,Female
+S0230,Carlos Watkins,"Martinez, Moore and Berger School",80,98,69,38,B+,Female
+S0231,Todd Newman,Wells-Russo School,94,71,97,47,B+,Female
+S0232,Pamela Mason,Cole-Jimenez School,94,68,45,78,B+,Female
+S0233,Daniel Jenkins,Wallace Group School,97,43,94,73,B+,Male
+S0234,Albert Williams,"Cooley, Oliver and Brown School",46,54,63,36,D,Female
+S0235,Susan Jones,Lawrence-Parker School,45,48,83,86,B,Female
+S0236,Mary Miller,Gonzalez and Sons School,74,91,94,94,A,Male
+S0237,Samuel Taylor,"Campos, Cox and Johnson School",46,77,96,54,B,Female
+S0238,Stacey Boyd,"Soto, Velasquez and Johnson School",76,83,75,78,B+,Male
+S0239,Sarah Taylor DVM,"Gilbert, Dennis and Holmes School",61,83,50,67,B,Female
+S0240,Ruben Beck,Richardson Ltd School,83,93,40,98,B+,Male
+S0241,Lisa Liu,"Jimenez, Torres and Coleman School",87,98,96,98,A+,Female
+S0242,Logan Morris,Hall-Walker School,76,41,62,66,B,Male
+S0243,Ronald Brown,Roman and Sons School,36,42,87,36,C,Female
+S0244,Amanda Davis,Black LLC School,46,41,82,49,C,Female
+S0245,Robert Rivera,Meyer-Smith School,98,99,99,46,A,Female
+S0246,Carolyn Hunt,Caldwell Ltd School,95,49,72,59,B,Female
+S0247,Danielle Snyder,Mclaughlin-Smith School,73,76,70,48,B,Male
+S0248,Katherine Dennis,Guerrero-Hudson School,38,77,78,84,B,Male
+S0249,Tyler Estrada,Kim-Rodriguez School,40,69,43,41,D,Male
+S0250,Raymond Lawson,"Potter, Washington and Ray School",95,96,36,55,B+,Male
+S0251,Eric Brooks,"Sandoval, Powers and Garcia School",93,35,70,86,B+,Female
+S0252,Jeffrey Pittman,Burke-Ayers School,62,53,50,83,B,Male
+S0253,Eric French,Brown PLC School,83,94,52,86,B+,Female
+S0254,Kelly Santana,Mccoy-Conway School,44,73,46,41,C,Female
+S0255,Kendra Grant,Webster-Thompson School,56,87,55,80,B,Male
+S0256,Lisa Thomas,Reynolds-Snyder School,46,44,91,38,C,Male
+S0257,Patricia Gray,Morse PLC School,100,42,49,94,B+,Female
+S0258,Ms. Tracy Cameron,Velasquez-Martinez School,43,68,83,38,C,Male
+S0259,Kathleen Wilson,Mitchell-Campbell School,59,91,68,80,B+,Female
+S0260,Shawn Walker,Kelley PLC School,66,72,37,52,C,Male
+S0261,Jason Hodge,"Wilkins, Small and Mcfarland School",57,78,71,59,B,Female
+S0262,Lisa Lloyd,Stone-Rivera School,75,66,42,90,B,Male
+S0263,David Holder,Olson Ltd School,52,71,83,91,B+,Female
+S0264,Erin Fields,Roach-Miller School,42,99,61,52,B,Female
+S0265,Mark Craig,Johnson-Espinoza School,51,80,54,55,B,Male
+S0266,Dorothy Gilbert,Carter-Smith School,89,64,63,40,B,Female
+S0267,Tara Thompson,Ortega-Walker School,85,66,84,88,A,Female
+S0268,Nicole Warner,Mcgee Inc School,44,85,83,44,B,Female
+S0269,Sandra Crosby,Andrews LLC School,78,65,100,62,B+,Female
+S0270,Amy Camacho,Juarez-Rodriguez School,62,43,53,64,C,Female
+S0271,Charles Davis,"Bryant, Morales and Johnson School",64,55,86,41,B,Female
+S0272,David Perez,Brown Group School,73,43,73,99,B+,Male
+S0273,Joel Wheeler,Hale Inc School,75,72,60,93,B+,Male
+S0274,James Green,"Russell, Knight and Olson School",84,83,51,64,B+,Male
+S0275,Ivan Bryan,"Foster, Anderson and Green School",36,76,35,99,B,Female
+S0276,Destiny Miller,Brock-Adams School,97,99,86,85,A+,Male
+S0277,Cynthia Harris,Long LLC School,64,50,88,45,B,Male
+S0278,Amber Potts,Schmidt Group School,47,86,65,36,C,Male
+S0279,Jerry Gutierrez,Valdez Inc School,53,40,78,65,C,Male
+S0280,David Higgins,Roy-Little School,57,91,70,37,B,Female
+S0281,Patricia Wilson,Fisher-Pace School,49,98,84,41,B,Female
+S0282,Richard Griffin,Murphy-Williams School,73,45,63,87,B,Male
+S0283,James Ellis MD,Francis-Stevens School,71,56,45,43,C,Female
+S0284,Michael Salazar,Hampton Inc School,35,42,70,54,C,Female
+S0285,Angela Gomez,"Mitchell, Ortiz and Fleming School",65,42,71,61,C,Male
+S0286,Brandon Simon,"Lee, Boyd and Rojas School",65,88,41,56,B,Male
+S0287,Elizabeth Marshall,Baker-Nichols School,75,96,48,37,B,Male
+S0288,Joshua Harrell,Harper PLC School,52,55,77,73,B,Female
+S0289,Jose Avila,"Garrett, Dunlap and Bowman School",42,72,71,64,B,Male
+S0290,Christopher Martinez,Stewart Group School,52,99,94,83,A,Female
+S0291,Michael Daniels,Le Group School,68,54,38,85,B,Female
+S0292,Melissa Walker,"Cortez, Floyd and Long School",76,86,85,88,A,Male
+S0293,Anthony Johnson,Perez Ltd School,100,47,49,88,B+,Female
+S0294,Miss Suzanne Jackson,Hampton Group School,76,59,47,70,B,Male
+S0295,Jennifer Warner,Best Ltd School,67,98,42,84,B+,Male
+S0296,Sarah Knight,Chandler PLC School,75,44,47,83,B,Female
+S0297,Matthew Jenkins,Medina LLC School,84,46,79,93,B+,Female
+S0298,Nina Green,"Marshall, Green and Martinez School",45,36,97,54,C,Female
+S0299,Emily Miles,Mathews-Brown School,51,50,98,90,B+,Male
+S0300,David Chavez,Garcia-Cardenas School,88,83,91,100,A+,Male
+S0301,Robert Nichols,"Thomas, Rodgers and Mason School",48,99,35,87,B,Male
+S0302,Thomas Yang,Best-Morgan School,59,69,57,97,B+,Female
+S0303,Sarah Valenzuela,Cohen-Wilkins School,94,58,58,91,B+,Male
+S0304,Jacqueline Nelson,"Coleman, Lopez and Murphy School",46,59,48,89,B,Male
+S0305,Mark Scott,Wilkins-Wells School,39,62,89,60,B,Male
+S0306,Todd Odom,Turner Inc School,84,89,61,94,A,Male
+S0307,Teresa Meyers,Mullen and Sons School,57,42,37,37,D,Male
+S0308,Chad Johnson,Johnson-Porter School,97,51,56,100,B+,Female
+S0309,Louis Jones,Chang-Harris School,73,86,74,100,A,Female
+S0310,Amanda Fischer,Jones-Hamilton School,60,35,44,56,D,Male
+S0311,Paul Lawson,Jackson PLC School,91,57,43,39,C,Male
+S0312,William Dyer,Pham-Wolfe School,62,45,96,93,B+,Female
+S0313,Debra Small,"Fry, Santiago and Walters School",45,70,85,84,B+,Male
+S0314,Cindy Lopez,"Martinez, Wong and Young School",81,100,80,43,B+,Female
+S0315,Miss Cindy Cohen MD,Murphy Inc School,49,98,52,72,B,Male
+S0316,Cassandra Henry,Green-Johnson School,46,49,76,84,B,Female
+S0317,Heather Robinson,Campbell Group School,35,89,69,81,B,Male
+S0318,James Williams,Greer-Green School,80,45,56,80,B,Female
+S0319,James Foster,"Clark, Garza and Elliott School",37,84,99,72,B+,Male
+S0320,Mrs. Laura Abbott,"Perez, Knight and Crawford School",88,64,94,81,A,Female
+S0321,Mark Myers,Carter-Montoya School,50,100,65,39,B,Male
+S0322,Rodney Colon,Simon-Hayes School,57,37,41,79,C,Female
+S0323,Sonya Trujillo,Cooper-Leonard School,95,42,61,36,C,Female
+S0324,Stephanie White,"Weaver, Fuentes and Morris School",90,44,84,61,B,Female
+S0325,Julie Brooks,Calhoun-Allen School,52,40,82,79,B,Female
+S0326,Joseph Lloyd,Reed Inc School,87,40,84,54,B,Male
+S0327,Donna Peters,Morris Group School,69,77,77,70,B+,Male
+S0328,Micheal Williams,Vargas Inc School,43,66,38,86,C,Female
+S0329,Christina Ramos,Allen-Gomez School,70,45,51,49,C,Male
+S0330,Daisy Lopez,Holt Inc School,68,55,100,69,B+,Male
+S0331,Anthony Nelson,Smith-Johnson School,71,65,79,98,B+,Female
+S0332,Ryan Black,Morris Group School,87,64,80,72,B+,Male
+S0333,Emily Lowe,Wilkerson Ltd School,56,35,45,77,C,Female
+S0334,Joseph Underwood,Smith-Sanchez School,54,62,61,71,B,Female
+S0335,Kelli Jones,Jacobson-Scott School,74,87,60,56,B,Female
+S0336,William Johnson,"Ball, Solis and Allen School",70,54,92,49,B,Male
+S0337,Travis Edwards,"Farley, Combs and Baker School",80,73,42,100,B+,Female
+S0338,Ashley Miller,"Hawkins, Schaefer and Kline School",82,53,85,87,B+,Male
+S0339,Kristen Nguyen,"Valencia, Padilla and Williams School",75,94,92,87,A,Male
+S0340,Patricia Collins,"Andersen, Miller and Nelson School",53,61,66,74,B,Male
+S0341,Gina Lowe,"Gray, Mckay and Eaton School",80,98,53,52,B+,Female
+S0342,Dennis Clark,Flores-Burns School,63,59,78,72,B,Male
+S0343,Sarah Garcia DDS,Hill Ltd School,90,39,81,94,B+,Female
+S0344,Victor Lang,Oliver Ltd School,36,61,43,75,C,Female
+S0345,Sarah Matthews,Gardner PLC School,37,61,86,52,C,Female
+S0346,Rachel Woods,Pierce-Williams School,61,90,98,59,B+,Female
+S0347,Alison Valentine,Hall-Jones School,70,46,41,78,C,Female
+S0348,Colin Hughes,"Holt, Jones and Vargas School",62,78,69,94,B+,Male
+S0349,Mark Hopkins,"Riddle, Jones and Joseph School",46,99,70,70,B+,Male
+S0350,George Thomas,Lyons-Hill School,78,48,76,60,B,Female
+S0351,Kristin Compton,Bennett LLC School,45,35,39,49,D,Male
+S0352,Dr. Jennifer Oneal,Ellison-Matthews School,92,79,68,65,B+,Male
+S0353,Joshua Moore,Zimmerman Ltd School,73,46,87,45,B,Female
+S0354,Seth Berry,"Shannon, Martin and Collier School",57,91,70,86,B+,Female
+S0355,Troy Frey,Ferguson-Smith School,100,50,95,78,A,Male
+S0356,Jason Lutz,"Webb, Salas and Novak School",63,96,97,39,B+,Male
+S0357,Brian Rhodes,"White, Fitzpatrick and Martinez School",81,53,71,62,B,Female
+S0358,Peter Stanley,"Santiago, Harrison and Cooper School",84,98,60,84,A,Female
+S0359,Richard Chambers,Baker-Sanchez School,46,40,43,89,C,Female
+S0360,Michael Scott,Foley Group School,94,52,36,58,B,Male
+S0361,Stephen Collins,Cervantes-Miller School,82,65,79,56,B+,Female
+S0362,Brandon Riley,"Chandler, Aguirre and Moreno School",61,100,97,85,A,Male
+S0363,Rachael Good,"Mason, Holmes and Webster School",95,77,48,70,B+,Male
+S0364,Elizabeth Banks,Anderson-Green School,43,40,37,58,D,Male
+S0365,James Russell,Hernandez LLC School,66,60,47,85,B,Male
+S0366,Seth Mcdaniel,"Williams, Sullivan and Jacobs School",76,37,93,38,B,Male
+S0367,Andrew Evans,Jackson Inc School,83,95,90,57,A,Male
+S0368,Susan Johnson,Cunningham-Mitchell School,77,87,45,97,B+,Female
+S0369,Kristina Johnson,Miller-Jones School,95,93,51,77,B+,Female
+S0370,David Harmon,Baker-Moss School,87,50,80,39,B,Male
+S0371,Jennifer Miller,"Norris, Rosario and Anderson School",37,37,96,86,B,Male
+S0372,Arthur Ward,Kerr Ltd School,88,83,98,83,A,Male
+S0373,Patrick Richardson,Brown and Sons School,58,68,40,54,C,Female
+S0374,Brandy Koch,Mills-Hart School,42,73,50,52,C,Female
+S0375,John Clements,Johnson LLC School,71,44,81,52,B,Female
+S0376,Laura Thompson,Roberts Inc School,63,52,99,50,B,Female
+S0377,Mary Williams,Richardson LLC School,79,89,88,38,B+,Female
+S0378,Amy Hale,"Thomas, Farley and Fisher School",41,42,50,59,D,Female
+S0379,Cynthia Hughes,"Pittman, Macias and Combs School",74,64,41,70,B,Male
+S0380,Monica Gay,Espinoza-Pearson School,48,53,90,37,C,Female
+S0381,Joseph Williamson,"Davis, Bauer and Wiggins School",61,70,38,47,C,Female
+S0382,Carlos Little,Brown-Hudson School,65,72,63,66,B,Female
+S0383,Maurice Navarro,"Cummings, Sanchez and Jacobs School",73,89,44,62,B,Male
+S0384,Charles Williams,Graham-Taylor School,74,60,100,77,B+,Female
+S0385,Christopher Terry,"Williams, Hughes and Guzman School",85,57,89,64,B+,Male
+S0386,Kelly Morton,Holmes-Hughes School,40,82,62,74,B,Male
+S0387,Danielle Woods,Leach-Wilson School,91,50,44,63,B,Male
+S0388,David Hall,Sutton PLC School,84,79,69,75,B+,Female
+S0389,Colleen Hernandez,Walker Ltd School,98,83,55,43,B,Male
+S0390,Robert Haynes MD,Moore Ltd School,37,69,65,66,C,Female
+S0391,Julie Harrison,"Smith, Cruz and Sanchez School",61,75,42,89,B,Male
+S0392,Summer Brown,Walker-Collins School,47,40,78,73,C,Male
+S0393,Anita Patton,"Hughes, Gonzalez and Bowman School",36,41,95,50,C,Female
+S0394,Michael Mcknight,"Jenkins, Nielsen and Powers School",82,94,47,81,B+,Female
+S0395,Jennifer Wilkerson,"Russell, Kennedy and Ross School",81,71,88,83,A,Female
+S0396,Scott Perkins,"Collins, Robinson and Harris School",73,58,52,77,B,Male
+S0397,Marcus Graves,"Adams, Miller and Kane School",48,78,87,42,B,Male
+S0398,Angela Johnson,"Wilson, Brooks and Hughes School",93,41,41,66,B,Female
+S0399,Amy Lozano,Gray Group School,82,74,85,55,B+,Male
+S0400,Catherine Hartman,Moore-Roberts School,57,76,80,71,B+,Female
+S0401,Keith Gray,Erickson-Meyers School,57,44,79,45,C,Female
+S0402,Arthur Frederick MD,"Lambert, Johnson and Tran School",96,72,99,57,A,Male
+S0403,Micheal Mcclain,Hernandez-Mcdonald School,69,60,88,96,B+,Female
+S0404,Vanessa Patterson,Hawkins-Stewart School,60,88,81,81,B+,Female
+S0405,Gregory Ford,Hicks-Hunt School,74,49,100,60,B+,Female
+S0406,Stacy Ford,"Pierce, Lee and Moore School",68,46,50,54,C,Female
+S0407,Michelle Mcneil,Caldwell Ltd School,52,71,41,56,C,Female
+S0408,Justin Harris,"Vega, Dennis and Alvarez School",87,45,89,67,B+,Male
+S0409,Taylor Gonzalez,Morgan PLC School,43,92,47,97,B,Male
+S0410,Brenda Anderson,Larson-Martin School,98,53,72,56,B,Male
+S0411,Hannah Kim,Harding LLC School,44,84,73,89,B+,Female
+S0412,Mrs. Heather Johnson,"Kirby, Moore and Long School",54,38,60,35,D,Female
+S0413,Richard Peters,"Turner, Ryan and Smith School",83,68,48,45,B,Female
+S0414,Dawn Strong,Yoder-Clark School,67,91,66,79,B+,Female
+S0415,Jennifer Warner,"Mercado, Clark and Brady School",41,61,50,92,B,Female
+S0416,Heather Garcia,"Huff, Miller and Burns School",88,52,39,98,B,Female
+S0417,Aaron Williams,Clarke Inc School,61,70,37,40,C,Female
+S0418,Michael Richard,Williams and Sons School,95,99,81,90,A+,Male
+S0419,Lisa Williamson,Garner-Shannon School,49,72,100,57,B,Male
+S0420,Chelsea Wise,Herrera-Howard School,40,51,58,81,C,Male
+S0421,James Wilson,Jenkins-Ramirez School,52,99,45,70,B,Male
+S0422,Stephen Cook,Ramirez Inc School,73,46,41,47,C,Male
+S0423,Madeline Lee,Frederick-Hughes School,58,50,67,79,B,Male
+S0424,Donna Ramsey,Luna-Garcia School,75,55,88,66,B+,Male
+S0425,Jennifer Bishop,Strong PLC School,46,39,43,56,D,Male
+S0426,Joseph Williams,Webb Ltd School,95,86,91,95,A+,Female
+S0427,Jason Wright,"Hancock, Rivera and Knox School",86,80,59,75,B+,Male
+S0428,Jessica Griffith,Acevedo-Noble School,78,83,54,63,B,Male
+S0429,Christine Fuller,Howard-Johnston School,55,51,36,56,D,Male
+S0430,Monica Sullivan,"Graves, Hernandez and Wade School",100,71,51,65,B+,Male
+S0431,Tonya Riggs,"Martin, Yoder and Caldwell School",47,47,86,68,B,Male
+S0432,Michael Hamilton,"Carpenter, Graham and Harris School",69,38,97,92,B+,Male
+S0433,Nicholas Chang,Fox-Lopez School,46,60,39,63,C,Male
+S0434,Joy Flores,Brown PLC School,86,70,84,85,A,Female
+S0435,Jack Santos,Chambers Inc School,81,48,91,57,B,Female
+S0436,Dawn Koch,Hayden PLC School,39,43,79,45,C,Female
+S0437,Daniel Guzman,"Powell, Rhodes and Mejia School",73,77,39,88,B,Male
+S0438,Shelly Soto,"Payne, Cook and Hughes School",57,96,58,88,B+,Female
+S0439,Caroline Peterson,Villanueva PLC School,78,70,83,41,B,Female
+S0440,Sean Martinez,Phillips-Nelson School,72,87,85,98,A,Female
+S0441,Robert Doyle,Hernandez-Peterson School,93,72,77,53,B+,Female
+S0442,Spencer Sullivan,"Shepherd, Moreno and Kirby School",52,45,46,46,D,Male
+S0443,Michael Gentry,"Manning, Price and Jones School",60,83,58,66,B,Female
+S0444,Susan Tran,"Medina, Curtis and Rosales School",95,88,42,45,B,Male
+S0445,Eric Campbell,Kelly-Mathis School,43,100,36,79,B,Female
+S0446,Anthony Beck,"Valdez, Washington and Kaufman School",94,64,92,41,B+,Male
+S0447,John Pierce,"Clark, Owens and Freeman School",46,70,52,43,C,Male
+S0448,James Sanders,"Curtis, Harper and Davis School",54,37,49,44,D,Female
+S0449,Jennifer Gates,"Davis, Gross and Barrera School",77,43,72,51,B,Male
+S0450,Alicia Gonzales,"Terry, Beasley and Garrett School",83,85,84,92,A,Male
+S0451,Gary Simon,Watson Ltd School,71,73,88,37,B,Female
+S0452,Tammy Cantu,Williamson Ltd School,66,66,87,99,B+,Male
+S0453,Lisa Smith,Wong-Murphy School,43,62,49,55,C,Male
+S0454,Joseph Martin,"Henry, Cox and Montoya School",46,46,68,97,B,Male
+S0455,Elizabeth Turner,Gomez LLC School,58,99,78,52,B+,Female
+S0456,Jeffrey Allen,Moses Group School,71,69,48,88,B,Female
+S0457,Adrienne Bell,Cruz Ltd School,80,47,66,93,B+,Male
+S0458,Anna Johnson,Jenkins-Day School,88,67,86,69,B+,Male
+S0459,John Martin,Fields-Jackson School,39,81,44,99,B,Male
+S0460,Thomas Bradley,Petersen-Herrera School,47,56,96,71,B,Female
+S0461,Denise Decker,Mann-Huber School,56,70,72,60,B,Female
+S0462,Courtney Vasquez,Russell-Morales School,63,59,94,37,B,Male
+S0463,Daryl Hernandez,Irwin PLC School,68,56,67,45,C,Male
+S0464,Brian Morales,"Paul, Jones and Robertson School",42,48,50,38,D,Male
+S0465,Vincent Mann Jr.,"Miller, Downs and Dawson School",41,86,78,59,B,Male
+S0466,Evan Hutchinson,Butler PLC School,56,41,46,41,D,Female
+S0467,Rebecca Adams,Smith Inc School,79,74,57,67,B,Female
+S0468,Calvin Green,Erickson Ltd School,61,48,52,46,C,Female
+S0469,Michael Mercer,Norton-Fisher School,87,63,83,53,B+,Female
+S0470,Kathleen Soto,Williams Group School,93,38,72,48,B,Male
+S0471,Tami Park,"Sanchez, Wong and Patterson School",77,64,43,67,B,Male
+S0472,Brian Collins,"Thompson, Wilson and Wright School",42,55,49,99,B,Female
+S0473,Melinda Williams,Myers-Fleming School,84,57,45,39,C,Female
+S0474,Jennifer Romero,Donaldson-Anderson School,42,59,90,90,B+,Female
+S0475,Lisa Gray,Smith Group School,54,36,97,56,B,Male
+S0476,Jennifer Gross,"Nguyen, Brown and Downs School",86,90,46,49,B,Female
+S0477,Raymond Maddox,Rodriguez PLC School,97,97,60,73,A,Male
+S0478,Zachary Williams,Rodriguez and Sons School,98,45,42,76,B,Male
+S0479,Kaitlyn Powell,Coleman PLC School,97,96,81,89,A+,Male
+S0480,Tracy Martin,"Potts, Kim and Richard School",36,97,79,88,B+,Male
+S0481,Christopher Boyle,Gould and Sons School,100,53,55,37,B,Male
+S0482,Angelica Rogers,Contreras Ltd School,44,39,71,48,C,Male
+S0483,Kevin Johnson,Anderson-Lyons School,78,98,83,94,A,Female
+S0484,Michael Baker,"Evans, Roberts and White School",38,56,98,98,B+,Male
+S0485,Troy Black,Campbell-Williams School,35,59,41,47,D,Female
+S0486,Timothy Walker,Koch Ltd School,91,40,69,94,B+,Female
+S0487,Theresa Robinson,Pitts-Newman School,36,35,51,73,D,Female
+S0488,Steven Hernandez,Ramsey-Barrett School,56,81,51,44,C,Female
+S0489,Tamara Brown,"Martinez, Casey and Jenkins School",40,48,49,75,C,Female
+S0490,Chelsea Bird,"Salazar, Smith and Smith School",76,71,87,70,B+,Male
+S0491,Jose Miller,"Smith, Hayes and Quinn School",38,80,99,97,B+,Male
+S0492,Kevin Jimenez,Brown Group School,45,71,95,56,B,Female
+S0493,Nicole Neal,"Robbins, Rollins and Allen School",97,35,53,99,B+,Female
+S0494,Lauren Winters,Adkins LLC School,61,85,64,36,B,Male
+S0495,Melissa Roberts DDS,Bass-Lewis School,65,76,72,46,B,Female
+S0496,Kathleen Rivera,Allen Inc School,95,37,40,82,B,Female
+S0497,Michelle Hobbs,Berry-Nelson School,94,46,53,52,B,Male
+S0498,Robin Mcdaniel,"Keller, Camacho and Jones School",84,84,75,67,B+,Female
+S0499,James Torres,Clark-Fowler School,62,49,38,35,D,Male
+S0500,Melinda Brown,Lee Ltd School,79,57,96,74,B+,Female
